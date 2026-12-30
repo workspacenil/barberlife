@@ -77,6 +77,10 @@
     var t = new THREE.CanvasTexture(c);
     t.anisotropy = 8;
     t.encoding = THREE.sRGBEncoding;
+    t.wrapS = THREE.ClampToEdgeWrapping;
+    t.wrapT = THREE.ClampToEdgeWrapping;
+    t.generateMipmaps = false;
+    t.minFilter = THREE.LinearFilter;
     return t;
   }
   function spaced(ctx, txt, cx, cy, font, fill, track) {
@@ -93,7 +97,7 @@
       g.addColorStop(0, 'rgba(255,255,255,.05)'); g.addColorStop(0.5, 'rgba(0,0,0,0)');
       g.addColorStop(1, 'rgba(0,0,0,.35)');
       c.fillStyle = g; c.fillRect(0, 0, w, h);
-      c.fillStyle = '#C39A5C'; c.fillRect(0, 10, w, 3); c.fillRect(0, h - 13, w, 3);
+      c.fillStyle = '#C39A5C'; c.fillRect(0, 26, w, 3); c.fillRect(0, h - 29, w, 3);
       spaced(c, 'STMNT', w / 2, h * 0.44, 'bold 148px Helvetica, Arial, sans-serif', '#F2EADA', 30);
       spaced(c, 'MATTE PASTE', w / 2, h * 0.74, 'bold 42px Helvetica, Arial, sans-serif', '#BFB3A0', 20);
       spaced(c, '100 ml', w * 0.885, h * 0.5, 'bold 34px Helvetica, Arial, sans-serif', '#8E8779', 2);
@@ -119,9 +123,9 @@
       g.addColorStop(0, 'rgba(255,255,255,.07)'); g.addColorStop(0.55, 'rgba(0,0,0,0)');
       g.addColorStop(1, 'rgba(0,0,0,.3)');
       c.fillStyle = g; c.fillRect(0, 0, w, h);
-      spaced(c, 'TEXTURE', w / 2, h * 0.2, 'bold 44px Helvetica, Arial, sans-serif', '#FBE9E7', 24);
-      spaced(c, 'DUST IT', w / 2, h * 0.5, 'bold 168px Helvetica, Arial, sans-serif', '#FFFFFF', 14);
-      spaced(c, 'MATTE VOLUME POWDER · 10 g', w / 2, h * 0.82, 'bold 34px Helvetica, Arial, sans-serif', '#FBE9E7', 6);
+      spaced(c, 'TEXTURE', w / 2, h * 0.3, 'bold 44px Helvetica, Arial, sans-serif', '#FBE9E7', 24);
+      spaced(c, 'DUST IT', w / 2, h * 0.52, 'bold 168px Helvetica, Arial, sans-serif', '#FFFFFF', 14);
+      spaced(c, 'MATTE VOLUME POWDER · 10 g', w / 2, h * 0.74, 'bold 34px Helvetica, Arial, sans-serif', '#FBE9E7', 6);
       spaced(c, 'OSiS+', w * 0.9, h * 0.5, 'bold 60px Helvetica, Arial, sans-serif', '#F6D9D6', 4);
     });
   }
@@ -241,7 +245,7 @@
     body.castShadow = true; body.receiveShadow = true;
     g.add(body);
 
-    var lab = labelMesh(osisTex(), 0.618, 0.62, 0.78, -1.4, 2.8);
+    var lab = labelMesh(osisTex(), 0.632, 0.62, 0.78, -1.4, 2.8);
     g.add(lab);
 
     var cap = new THREE.Mesh(new THREE.CylinderGeometry(0.61, 0.61, 0.26, 64), MAT.red());
@@ -545,8 +549,13 @@
       g.position.y = bob + near * 0.04;
 
       if (!dragging) {
-        g.rotation.y += (reduce ? 0 : 0.0035) + spinVel * 0.5;
-        spinVel *= 0.92;
+        if (Math.abs(spinVel) > 0.001) {
+          g.rotation.y += spinVel * 0.5;
+          spinVel *= 0.92;
+        } else if (!reduce) {
+          var sway = Math.sin(t * 0.4 + i * 1.7) * 0.5;
+          g.rotation.y += (sway - g.rotation.y) * Math.min(1, dt * 1.5);
+        }
         if (focus < 0) g.rotation.x += (0 - g.rotation.x) * 0.06;
       }
 
