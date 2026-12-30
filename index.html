@@ -124,8 +124,8 @@
     </div>
   </section>
 
-  <!-- ============ PRODUCTES (al començament) ============ -->
-  <section class="products" id="productes">
+  <!-- ============ PRODUCTES EN PRIMER PLA ============ -->
+  <section class="prods">
     <div class="wrap">
       <header class="head head--row reveal">
         <div>
@@ -136,63 +136,27 @@
       </header>
     </div>
 
-    <div class="shelf" id="shelf">
-      <article class="prod" data-product="cera" tabindex="0" role="button" aria-label="STMNT Matte Paste">
-        <div class="prod__glow" aria-hidden="true"></div>
-        <div class="prod__tin" aria-hidden="true">
-          <div class="tin__lid"></div>
-          <div class="tin__body"></div>
-          <div class="tin__label"><span>STMNT</span><em>MATTE PASTE</em></div>
-        </div>
-        <div class="prod__meta">
-          <span class="prod__tag" data-i18n="prod.1.tag">Cera</span>
-          <h3 class="prod__name">STMNT Matte Paste</h3>
-          <p class="prod__text" data-i18n="prod.1.text">Cera d'acabat mat, fixació forta i sense brillantor. 100 ml.</p>
-          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
-        </div>
-      </article>
-
-      <article class="prod" data-product="agua" tabindex="0" role="button" aria-label="Nirvel Basic Agua Marina">
-        <div class="prod__glow" aria-hidden="true"></div>
-        <div class="prod__bottle" aria-hidden="true">
-          <div class="btl__head"></div>
-          <div class="btl__neck"></div>
-          <div class="btl__body"><span class="btl__brand">nirvel<em>BASIC</em></span></div>
-        </div>
-        <div class="prod__meta">
-          <span class="prod__tag" data-i18n="prod.2.tag">Esprai</span>
-          <h3 class="prod__name">Nirvel Basic Agua Marina</h3>
-          <p class="prod__text" data-i18n="prod.2.text">Agua de modelaje: textura i moviment sense apelmassar. 500 ml.</p>
-          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
-        </div>
-      </article>
-
-      <article class="prod" data-product="dustit" tabindex="0" role="button" aria-label="Schwarzkopf OSiS+ Dust It">
-        <div class="prod__glow" aria-hidden="true"></div>
-        <div class="prod__bottle prod__bottle--red" aria-hidden="true">
-          <div class="btl__cap"></div>
-          <div class="btl__body"><span class="btl__brand btl__brand--osis">OSiS<sup>+</sup><em>DUST IT</em></span></div>
-        </div>
-        <div class="prod__meta">
-          <span class="prod__tag" data-i18n="prod.3.tag">Volum</span>
-          <h3 class="prod__name">Schwarzkopf OSiS+ Dust It</h3>
-          <p class="prod__text" data-i18n="prod.3.text">Pólvores matificants de volum: una mica al clatell i el cabell agafa cos. 10 g.</p>
-          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
-        </div>
-      </article>
-
-      <article class="prod" data-product="clip" tabindex="0" role="button" aria-label="Pinça texturitzadora">
-        <div class="prod__glow" aria-hidden="true"></div>
-        <div class="prod__clip" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2E3E7"/><stop offset=".45" stop-color="#B9BBC2"/><stop offset=".75" stop-color="#9EA0A8"/><stop offset="1" stop-color="#CFD1D6"/></linearGradient></defs><g fill="none" stroke="url(#cg)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M165 118 L58 22 L34 152 Z"/><path d="M84.8 46 L74.1 57.9"/><path d="M106.2 65.2 L95.5 77.1"/><path d="M127.6 84.4 L116.9 96.3"/><path d="M149 103.6 L138.3 115.5"/><path d="M66.8 143.5 L70.8 128"/><path d="M93 136.7 L97 121.2"/><path d="M119.2 129.9 L123.2 114.4"/><path d="M145.4 123.1 L149.4 107.6"/></g></svg></div>
-        <div class="prod__meta">
-          <span class="prod__tag" data-i18n="prod.4.tag">Eines</span>
-          <h3 class="prod__name" data-i18n="prod.4.name">Pinça texturitzadora</h3>
-          <p class="prod__text" data-i18n="prod.4.text">Per donar textura i aixecar l'arrel sense marcar el cabell.</p>
-          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
-        </div>
-      </article>
+    <div class="stage-track" id="productes">
+    <div class="stage" id="stage">
+      <canvas id="gl" aria-label="Productes de Barber Life en 3D"></canvas>
+      <div class="stage__scrim" aria-hidden="true"></div>
+      <div class="stage__caption" id="cap">
+        <span class="stage__tag" id="capTag">Cera</span>
+        <h3 class="stage__name" id="capName">STMNT Matte Paste</h3>
+        <p class="stage__text" id="capText">Cera d'acabat mat, fixació forta i sense brillantor. 100 ml.</p>
+        <button class="stage__open" id="capOpen" type="button">Mirar de prop</button>
+      </div>
+      <div class="stage__dots" id="dots" aria-hidden="true"></div>
+      <p class="stage__hint" id="hint">Arrossega per girar · toca un producte</p>
     </div>
-    <p class="shelf__hint" data-i18n="prod.hint">Arrossega o toca per obrir</p>
+    </div>
+
+    <div class="prods__fallback">
+      <figure><img src="assets/img/products/stmnt_label.png" alt="STMNT Matte Paste"><figcaption>STMNT Matte Paste</figcaption></figure>
+      <figure><img src="assets/img/products/nirvel_label.png" alt="Nirvel Basic Agua Marina"><figcaption>Nirvel Basic Agua Marina</figcaption></figure>
+      <figure><img src="assets/img/products/osis_label.png" alt="Schwarzkopf OSiS+ Dust It"><figcaption>Schwarzkopf OSiS+ Dust It</figcaption></figure>
+      <figure><img src="assets/img/products/clip_cut.png" alt="Pinça texturitzadora"><figcaption>Pinça texturitzadora</figcaption></figure>
+    </div>
   </section>
 
   <!-- ============ SERVEIS ============ -->
@@ -358,26 +322,8 @@
   </div>
 </footer>
 
-<!-- visor 3D -->
-<div class="viewer" id="viewer" hidden>
-  <div class="viewer__bg" data-close></div>
-  <div class="viewer__panel" role="dialog" aria-modal="true" aria-labelledby="viewerName">
-    <button class="viewer__close" data-close aria-label="Tancar">×</button>
-    <div class="viewer__stage">
-      <div class="tin3d" id="tin3d">
-        <div class="tin3d__shadow" aria-hidden="true"></div>
-      </div>
-      <p class="viewer__drag" data-i18n="viewer.drag">Arrossega per girar</p>
-    </div>
-    <div class="viewer__copy">
-      <span class="viewer__tag" id="viewerTag" data-i18n="prod.1.tag">Cera</span>
-      <h3 class="viewer__name" id="viewerName">STMNT Matte Paste</h3>
-      <p class="viewer__text" id="viewerText" data-i18n="prod.1.text">Cera d'acabat mat, fixació forta i sense brillantor. 100 ml.</p>
-      <a class="btn btn--brass" href="tel:+34931350381" data-i18n="viewer.ask">Pregunta'ns al local</a>
-    </div>
-  </div>
-</div>
-
+<script src="assets/js/vendor/three.min.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/products.js"></script>
 </body>
 </html>
