@@ -365,6 +365,10 @@
 
     clock = new THREE.Clock();
     resize();
+    /* the sticky stage has no final height until styles + fonts settle */
+    requestAnimationFrame(resize);
+    window.addEventListener('load', resize);
+    if (window.ResizeObserver) { try { new ResizeObserver(resize).observe(stage); } catch (e) {} }
     renderCaption(0);
     buildDots();
     bindEvents();
@@ -527,6 +531,9 @@
 
   function tick() {
     raf = requestAnimationFrame(tick);
+    if ((tick.n = (tick.n || 0) + 1) % 30 === 0) {
+      if (stage.clientWidth !== renderer.domElement.width || stage.clientHeight !== renderer.domElement.height) resize();
+    }
     var t = clock.getElapsedTime();
     var dt = Math.min(0.05, t - (tick.last || t)); tick.last = t;
 
