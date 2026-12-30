@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Barber Life · Barberia a Súria</title>
 <meta name="description" content="Barber Life, barberia a Súria. Tall, barba i afaitat a navalla amb l'Olga, la Lady Barber del poble. Carrer de González Solesio, 9.">
-<meta name="theme-color" content="#F3EDE3">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='9' fill='%2314110E'/><path d='M14 26V14h3.4c2.6 0 4.2 1.4 4.2 3.6s-1.6 3.6-4.2 3.6H16.6' fill='none' stroke='%23F3EDE3' stroke-width='2.1' stroke-linecap='round'/><circle cx='26' cy='24.4' r='2.1' fill='%23C08B4E'/></svg>">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='9' fill='%230B0B0C'/><path d='M14 26V14h3.4c2.6 0 4.2 1.4 4.2 3.6s-1.6 3.6-4.2 3.6H16.6' fill='none' stroke='%23F3EDE3' stroke-width='2.1' stroke-linecap='round'/><circle cx='26' cy='24.4' r='2.1' fill='%23C39A5C'/></svg>">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -24,9 +24,9 @@
   </a>
 
   <nav class="top__nav" aria-label="Principal">
+    <a href="#productes" data-i18n="nav.products">Productes</a>
     <a href="#serveis" data-i18n="nav.services">Serveis</a>
     <a href="#local" data-i18n="nav.place">El local</a>
-    <a href="#productes" data-i18n="nav.products">Productes</a>
     <a href="#contacte" data-i18n="nav.contact">Contacte</a>
   </nav>
 
@@ -36,7 +36,7 @@
       <button class="lang__btn" data-lang="es" aria-pressed="false">ES</button>
       <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <a class="btn btn--ink top__cta" href="tel:+34931350381" data-i18n="nav.book">Demana hora</a>
+    <a class="btn btn--brass top__cta" href="tel:+34931350381" data-i18n="nav.book">Demana hora</a>
   </div>
 </header>
 
@@ -44,6 +44,49 @@
 
   <!-- ============ PORTADA ============ -->
   <section class="hero" id="portada">
+    <div class="hero__tools" aria-hidden="true">
+      <svg class="tool tool--clipper" viewBox="0 0 120 200" data-depth="1.25">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <rect x="34" y="14" width="52" height="86" rx="12"/>
+          <path d="M40 14v-4h40v4"/>
+          <path d="M44 24h32M44 34h32M44 44h32M44 54h32M44 64h32M44 74h32"/>
+          <path d="M40 100h40l-3 26H43z"/>
+          <path d="M46 126v18a14 14 0 0 0 28 0v-18"/>
+          <path d="M52 140h16M52 148h16"/>
+          <circle cx="60" cy="168" r="3"/>
+          <path d="M34 60h-8M86 60h8"/>
+        </g>
+      </svg>
+
+      <svg class="tool tool--razor" viewBox="0 0 220 120" data-depth="0.8">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <path d="M14 78h96a10 10 0 0 0 10-10V52a10 10 0 0 0-10-10H14z"/>
+          <path d="M24 66h74"/>
+          <path d="M120 60h22"/>
+          <path d="M142 44l58 22-58 14z"/>
+          <path d="M150 58l42 10"/>
+          <circle cx="120" cy="60" r="3.4"/>
+        </g>
+      </svg>
+
+      <svg class="tool tool--scissors" viewBox="0 0 200 200" data-depth="1.6">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <circle cx="52" cy="152" r="17"/>
+          <circle cx="96" cy="170" r="17"/>
+          <path d="M64 138L146 34M88 156L150 44"/>
+          <path d="M140 30l12 6M146 40l12 6"/>
+          <circle cx="112" cy="112" r="4"/>
+        </g>
+      </svg>
+
+      <svg class="tool tool--comb" viewBox="0 0 200 90" data-depth="1.05">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <path d="M10 34h180v16H10z"/>
+          <path d="M22 50v22M36 50v22M50 50v22M64 50v22M78 50v22M92 50v22M106 50v22M120 50v22M134 50v22M148 50v22M162 50v22M176 50v22"/>
+        </g>
+      </svg>
+    </div>
+
     <div class="hero__inner">
       <div class="hero__copy">
         <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="hero.kicker">Barberia a Súria · Lady Barber</span></p>
@@ -53,8 +96,8 @@
         </h1>
         <p class="hero__sub" data-i18n="hero.sub">Tall, barba i afaitat a navalla en un espai clar, net i sense presses. Amb l'Olga, que et farà sentir com a casa.</p>
         <div class="hero__acts">
-          <a class="btn btn--ink" href="tel:+34931350381" data-i18n="hero.cta1">Demana hora</a>
-          <a class="btn btn--ghost" href="https://maps.google.com/?q=Barber+Life+Carrer+de+Gonz%C3%A1lez+Solesio+9+S%C3%BAria" target="_blank" rel="noopener" data-i18n="hero.cta2">Com arribar-hi</a>
+          <a class="btn btn--brass" href="tel:+34931350381" data-i18n="hero.cta1">Demana hora</a>
+          <a class="btn btn--ghost" href="#productes" data-i18n="hero.cta2">Veure productes</a>
         </div>
         <p class="hero__note" data-i18n="hero.note">De dilluns a divendres · 9:00–12:30 i 15:00–20:00</p>
       </div>
@@ -81,53 +124,94 @@
     </div>
   </section>
 
+  <!-- ============ PRODUCTES (al començament) ============ -->
+  <section class="products" id="productes">
+    <div class="wrap">
+      <header class="head head--row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="prod.kicker">Productes</span></p>
+          <h2 class="h2 h2--light"><span data-i18n="prod.title">El que tenim a taulell</span></h2>
+        </div>
+        <p class="head__note" data-i18n="prod.lead">Toca un producte i mira'l girar. Els que fem servir cada dia i els que t'emportes a casa.</p>
+      </header>
+    </div>
+
+    <div class="shelf" id="shelf">
+      <article class="prod" data-product="cera" tabindex="0" role="button" aria-label="STMNT Matte Paste">
+        <div class="prod__glow" aria-hidden="true"></div>
+        <div class="prod__tin" aria-hidden="true">
+          <div class="tin__lid"></div>
+          <div class="tin__body"></div>
+          <div class="tin__label"><span>STMNT</span><em>MATTE PASTE</em></div>
+        </div>
+        <div class="prod__meta">
+          <span class="prod__tag" data-i18n="prod.1.tag">Cera</span>
+          <h3 class="prod__name">STMNT Matte Paste</h3>
+          <p class="prod__text" data-i18n="prod.1.text">Cera d'acabat mat, fixació forta i sense brillantor. 100 ml.</p>
+          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
+        </div>
+      </article>
+
+      <article class="prod" data-product="agua" tabindex="0" role="button" aria-label="Nirvel Basic Agua Marina">
+        <div class="prod__glow" aria-hidden="true"></div>
+        <div class="prod__bottle" aria-hidden="true">
+          <div class="btl__head"></div>
+          <div class="btl__neck"></div>
+          <div class="btl__body"><span class="btl__brand">nirvel<em>BASIC</em></span></div>
+        </div>
+        <div class="prod__meta">
+          <span class="prod__tag" data-i18n="prod.2.tag">Esprai</span>
+          <h3 class="prod__name">Nirvel Basic Agua Marina</h3>
+          <p class="prod__text" data-i18n="prod.2.text">Agua de modelaje: textura i moviment sense apelmassar. 500 ml.</p>
+          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
+        </div>
+      </article>
+
+      <article class="prod" data-product="dustit" tabindex="0" role="button" aria-label="Schwarzkopf OSiS+ Dust It">
+        <div class="prod__glow" aria-hidden="true"></div>
+        <div class="prod__bottle prod__bottle--red" aria-hidden="true">
+          <div class="btl__cap"></div>
+          <div class="btl__body"><span class="btl__brand btl__brand--osis">OSiS<sup>+</sup><em>DUST IT</em></span></div>
+        </div>
+        <div class="prod__meta">
+          <span class="prod__tag" data-i18n="prod.3.tag">Volum</span>
+          <h3 class="prod__name">Schwarzkopf OSiS+ Dust It</h3>
+          <p class="prod__text" data-i18n="prod.3.text">Pólvores matificants de volum: una mica al clatell i el cabell agafa cos. 10 g.</p>
+          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
+        </div>
+      </article>
+
+      <article class="prod" data-product="clip" tabindex="0" role="button" aria-label="Pinça texturitzadora">
+        <div class="prod__glow" aria-hidden="true"></div>
+        <div class="prod__clip" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2E3E7"/><stop offset=".45" stop-color="#B9BBC2"/><stop offset=".75" stop-color="#9EA0A8"/><stop offset="1" stop-color="#CFD1D6"/></linearGradient></defs><g fill="none" stroke="url(#cg)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M165 118 L58 22 L34 152 Z"/><path d="M84.8 46 L74.1 57.9"/><path d="M106.2 65.2 L95.5 77.1"/><path d="M127.6 84.4 L116.9 96.3"/><path d="M149 103.6 L138.3 115.5"/><path d="M66.8 143.5 L70.8 128"/><path d="M93 136.7 L97 121.2"/><path d="M119.2 129.9 L123.2 114.4"/><path d="M145.4 123.1 L149.4 107.6"/></g></svg></div>
+        <div class="prod__meta">
+          <span class="prod__tag" data-i18n="prod.4.tag">Eines</span>
+          <h3 class="prod__name" data-i18n="prod.4.name">Pinça texturitzadora</h3>
+          <p class="prod__text" data-i18n="prod.4.text">Per donar textura i aixecar l'arrel sense marcar el cabell.</p>
+          <span class="prod__cta" data-i18n="prod.open">Mirar en 3D</span>
+        </div>
+      </article>
+    </div>
+    <p class="shelf__hint" data-i18n="prod.hint">Arrossega o toca per obrir</p>
+  </section>
+
   <!-- ============ SERVEIS ============ -->
   <section class="services" id="serveis">
     <div class="wrap">
       <header class="head reveal">
-        <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="services.kicker">Serveis</span></p>
-        <h2 class="h2"><span data-i18n="services.title">El que fem</span></h2>
+        <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="services.kicker">Serveis</span></p>
+        <h2 class="h2 h2--light"><span data-i18n="services.title">El que fem</span></h2>
         <p class="lead" data-i18n="services.lead">Tots els serveis inclouen rentat, acabat i una estona de conversa. Preus i disponibilitat, al local o per telèfon.</p>
       </header>
     </div>
 
     <div class="parade" id="parade" tabindex="0" aria-label="Serveis">
-      <article class="svc reveal">
-        <span class="svc__num">01</span>
-        <h3 class="svc__name" data-i18n="svc.1.name">Tall de cabell</h3>
-        <p class="svc__text" data-i18n="svc.1.text">Clàssic o actual, fet amb temps i amb el que et va bé a tu.</p>
-        <span class="svc__meta" data-i18n="svc.1.meta">30 min</span>
-      </article>
-      <article class="svc reveal">
-        <span class="svc__num">02</span>
-        <h3 class="svc__name" data-i18n="svc.2.name">Afaitat a navalla</h3>
-        <p class="svc__text" data-i18n="svc.2.text">Toalla calenta, navalla i pell cuidada com toca.</p>
-        <span class="svc__meta" data-i18n="svc.2.meta">30 min</span>
-      </article>
-      <article class="svc reveal">
-        <span class="svc__num">03</span>
-        <h3 class="svc__name" data-i18n="svc.3.name">Arreglo de barba</h3>
-        <p class="svc__text" data-i18n="svc.3.text">Perfilar, igualar i deixar-la al seu punt.</p>
-        <span class="svc__meta" data-i18n="svc.3.meta">20 min</span>
-      </article>
-      <article class="svc reveal">
-        <span class="svc__num">04</span>
-        <h3 class="svc__name" data-i18n="svc.4.name">Tall infantil</h3>
-        <p class="svc__text" data-i18n="svc.4.text">Paciència infinita i bon humor assegurats.</p>
-        <span class="svc__meta" data-i18n="svc.4.meta">25 min</span>
-      </article>
-      <article class="svc reveal">
-        <span class="svc__num">05</span>
-        <h3 class="svc__name" data-i18n="svc.5.name">Color i tints naturals</h3>
-        <p class="svc__text" data-i18n="svc.5.text">Cobertura suau, respectant el cabell i el seu temps.</p>
-        <span class="svc__meta" data-i18n="svc.5.meta">60 min</span>
-      </article>
-      <article class="svc reveal">
-        <span class="svc__num">06</span>
-        <h3 class="svc__name" data-i18n="svc.6.name">Tractament facial</h3>
-        <p class="svc__text" data-i18n="svc.6.text">Neteja i massatge per acabar de relaxar-te.</p>
-        <span class="svc__meta" data-i18n="svc.6.meta">30 min</span>
-      </article>
+      <article class="svc reveal"><span class="svc__num">01</span><h3 class="svc__name" data-i18n="svc.1.name">Tall de cabell</h3><p class="svc__text" data-i18n="svc.1.text">Clàssic o actual, fet amb temps i amb el que et va bé a tu.</p><span class="svc__meta" data-i18n="svc.1.meta">30 min</span></article>
+      <article class="svc reveal"><span class="svc__num">02</span><h3 class="svc__name" data-i18n="svc.2.name">Afaitat a navalla</h3><p class="svc__text" data-i18n="svc.2.text">Toalla calenta, navalla i pell cuidada com toca.</p><span class="svc__meta" data-i18n="svc.2.meta">30 min</span></article>
+      <article class="svc reveal"><span class="svc__num">03</span><h3 class="svc__name" data-i18n="svc.3.name">Arreglo de barba</h3><p class="svc__text" data-i18n="svc.3.text">Perfilar, igualar i deixar-la al seu punt.</p><span class="svc__meta" data-i18n="svc.3.meta">20 min</span></article>
+      <article class="svc reveal"><span class="svc__num">04</span><h3 class="svc__name" data-i18n="svc.4.name">Tall infantil</h3><p class="svc__text" data-i18n="svc.4.text">Paciència infinita i bon humor assegurats.</p><span class="svc__meta" data-i18n="svc.4.meta">25 min</span></article>
+      <article class="svc reveal"><span class="svc__num">05</span><h3 class="svc__name" data-i18n="svc.5.name">Color i tints naturals</h3><p class="svc__text" data-i18n="svc.5.text">Cobertura suau, respectant el cabell i el seu temps.</p><span class="svc__meta" data-i18n="svc.5.meta">60 min</span></article>
+      <article class="svc reveal"><span class="svc__num">06</span><h3 class="svc__name" data-i18n="svc.6.name">Tractament facial</h3><p class="svc__text" data-i18n="svc.6.text">Neteja i massatge per acabar de relaxar-te.</p><span class="svc__meta" data-i18n="svc.6.meta">30 min</span></article>
     </div>
     <p class="parade__hint" data-i18n="services.hint">Arrossega per veure-ho tot</p>
   </section>
@@ -138,75 +222,35 @@
       <div class="place__copy reveal">
         <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="place.kicker">El local</span></p>
         <h2 class="h2 h2--light"><span data-i18n="place.title">Un espai clar, net i sense presses.</span></h2>
-        <p data-i18n="place.p1">Parets blanques, maons a la vista i molta llum. Res de màquines escandaloses ni presses: aquí es ve a sortir bé.</p>
+        <p data-i18n="place.p1">Parets blanques, maons a la vista i molta llum. Res de presses: aquí es ve a sortir bé.</p>
         <p data-i18n="place.p2">L'Olga és la Lady Barber del poble. Et talla els cabells, t'afaita, t'espera amb un cafè i té una paciència infinita amb els nens.</p>
-        <a class="btn btn--bone" href="tel:+34931350381" data-i18n="place.cta">Truca'ns</a>
+        <a class="btn btn--brass" href="tel:+34931350381" data-i18n="place.cta">Truca'ns</a>
       </div>
 
-      <div class="place__reviews">
-        <figure class="quote reveal">
-          <blockquote data-i18n="q1">El negoci sempre impol·lut. Una paciència amb els nens infinita i unes mans d'or per tallar i afaitar.</blockquote>
-          <figcaption data-i18n="q1by">Ressenya a Google</figcaption>
-        </figure>
-        <figure class="quote reveal">
-          <blockquote data-i18n="q2">Local modern i net. Amb l'Olga et sents com a casa.</blockquote>
-          <figcaption data-i18n="q2by">Ressenya a Google</figcaption>
-        </figure>
-        <figure class="quote reveal">
-          <blockquote data-i18n="q3">Una lady barber encantadora. Un cafè mentre esperes, molt higiènic i a bon preu.</blockquote>
-          <figcaption data-i18n="q3by">Ressenya a Google</figcaption>
-        </figure>
+      <div class="place__facts reveal">
+        <div class="fact"><span class="fact__k" data-i18n="fact.1.k">Qui</span><span class="fact__v">Olga · Lady Barber</span></div>
+        <div class="fact"><span class="fact__k" data-i18n="fact.2.k">On</span><span class="fact__v">González Solesio, 9 · Súria</span></div>
+        <div class="fact"><span class="fact__k" data-i18n="fact.3.k">Com</span><span class="fact__v" data-i18n="fact.3.v">Navalla, tisores i paciència</span></div>
+        <div class="fact"><span class="fact__k" data-i18n="fact.4.k">Amb nens</span><span class="fact__v" data-i18n="fact.4.v">Sempre benvinguts</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ============ PRODUCTES ============ -->
-  <section class="products" id="productes">
-    <div class="wrap">
-      <header class="head reveal">
-        <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="prod.kicker">Productes</span></p>
-        <h2 class="h2"><span data-i18n="prod.title">El que tenim a taulell</span></h2>
-        <p class="lead" data-i18n="prod.lead">Els productes que fem servir i que t'emportes a casa. Pregunta'ns al local.</p>
-      </header>
-
-      <div class="pills" id="pills">
-        <!-- S'hi afegeixen els productes que passi en Nil -->
-        <article class="pill reveal">
-          <span class="pill__tag" data-i18n="prod.1.tag">Cera</span>
-          <h3 class="pill__name">Cera mate Smint</h3>
-          <p class="pill__text" data-i18n="prod.1.text">Fixació forta, acabat mat i sense brillantor.</p>
-          <span class="pill__where" data-i18n="prod.where">Disponible al local</span>
-        </article>
-
-        <article class="pill pill--soon reveal">
-          <span class="pill__tag" data-i18n="prod.more.tag">Aviat</span>
-          <h3 class="pill__name" data-i18n="prod.more.name">La resta de la llista</h3>
-          <p class="pill__text" data-i18n="prod.more.text">Estem acabant d'ordenar els productes del taulell. Els anirem posant aquí.</p>
-          <span class="pill__where" data-i18n="prod.where">Disponible al local</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACTE ============ -->
+  <!-- ============ CONTACTE + MAPA ============ -->
   <section class="contact" id="contacte">
     <div class="wrap contact__grid">
       <div class="contact__copy reveal">
-        <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span><span data-i18n="contact.kicker">Horari i contacte</span></p>
-        <h2 class="h2"><span data-i18n="contact.title">Vine quan vulguis</span></h2>
+        <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="contact.kicker">Horari i contacte</span></p>
+        <h2 class="h2 h2--light"><span data-i18n="contact.title">Vine quan vulguis</span></h2>
         <address class="addr">
           <span>Carrer de González Solesio, 9</span>
           <span>08260 Súria, Barcelona</span>
           <a href="tel:+34931350381">931 35 03 81</a>
         </address>
         <div class="contact__acts">
-          <a class="btn btn--ink" href="tel:+34931350381" data-i18n="contact.call">Truca i reserva</a>
-          <a class="btn btn--ghost" href="https://maps.google.com/?q=Barber+Life+Carrer+de+Gonz%C3%A1lez+Solesio+9+S%C3%BAria" target="_blank" rel="noopener" data-i18n="contact.map">Obre al mapa</a>
+          <a class="btn btn--brass" href="tel:+34931350381" data-i18n="contact.call">Truca i reserva</a>
         </div>
-      </div>
 
-      <div class="hours reveal">
-        <h3 class="hours__title" data-i18n="hours.title">Horari</h3>
         <ul class="hours__list">
           <li><span data-i18n="day.mon">Dilluns</span><b>9:00–12:30 · 15:00–20:00</b></li>
           <li><span data-i18n="day.tue">Dimarts</span><b>9:00–12:30</b></li>
@@ -216,6 +260,88 @@
           <li class="is-off"><span data-i18n="day.sat">Dissabte</span><b data-i18n="hours.closed">Tancat</b></li>
           <li class="is-off"><span data-i18n="day.sun">Diumenge</span><b data-i18n="hours.closed">Tancat</b></li>
         </ul>
+      </div>
+
+      <div class="mapcard reveal">
+        <iframe class="map" title="Mapa de Barber Life a Súria" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Barber%20Life%2C%20Carrer%20de%20Gonz%C3%A1lez%20Solesio%2C%209%2C%2008260%20S%C3%BAria&z=16&output=embed"></iframe>
+        <div class="mapcard__foot">
+          <span data-i18n="map.where">Al centre de Súria, a peu de carrer</span>
+          <a href="https://maps.google.com/?q=Barber+Life+Carrer+de+Gonz%C3%A1lez+Solesio+9+S%C3%BAria" target="_blank" rel="noopener" data-i18n="map.open">Obre al mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESSENYES (al final) ============ -->
+  <section class="reviews" id="ressenyes">
+    <div class="wrap">
+      <header class="head head--row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="rev.kicker">Ressenyes</span></p>
+          <h2 class="h2 h2--light"><span data-i18n="rev.title">El que diu la gent</span></h2>
+        </div>
+        <div class="score reveal">
+          <b>5,0</b>
+          <div class="score__stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </div>
+          <span data-i18n="rev.count">44 ressenyes a Google</span>
+        </div>
+      </header>
+
+      <div class="revs">
+        <article class="rev reveal">
+          <div class="rev__stars" aria-label="5 de 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </div>
+          <p class="rev__text">És la primera vegada que hi anava. L'Olga m'ha atès bé, és agradable, bon tall de cabell i bon preu.</p>
+          <footer class="rev__by"><b>jordi rodriguez sole</b><span data-i18n="rev.meta">Google · fa 3 anys</span></footer>
+        </article>
+
+        <article class="rev reveal">
+          <div class="rev__stars" aria-label="5 de 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </div>
+          <p class="rev__text">La millor de Súria! Gran tracte i professionalitat.</p>
+          <footer class="rev__by"><b>Bruc Estruch</b><span data-i18n="rev.meta">Google · fa 3 anys</span></footer>
+        </article>
+
+        <article class="rev reveal">
+          <div class="rev__stars" aria-label="5 de 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </div>
+          <p class="rev__text">Bon servei, tracte molt amable i proper.</p>
+          <footer class="rev__by"><b>ReivaxLHDP</b><span data-i18n="rev.meta">Google · fa 6 anys</span></footer>
+        </article>
+
+        <article class="rev reveal">
+          <div class="rev__stars" aria-label="5 de 5">
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </div>
+          <p class="rev__text">Ens agrada molt.</p>
+          <footer class="rev__by"><b>Montse Serra de Dou</b><span data-i18n="rev.meta">Google · fa 3 anys</span></footer>
+        </article>
       </div>
     </div>
   </section>
@@ -231,6 +357,26 @@
     <p class="foot__small" data-i18n="foot.small">Web feta per Firma Studio</p>
   </div>
 </footer>
+
+<!-- visor 3D -->
+<div class="viewer" id="viewer" hidden>
+  <div class="viewer__bg" data-close></div>
+  <div class="viewer__panel" role="dialog" aria-modal="true" aria-labelledby="viewerName">
+    <button class="viewer__close" data-close aria-label="Tancar">×</button>
+    <div class="viewer__stage">
+      <div class="tin3d" id="tin3d">
+        <div class="tin3d__shadow" aria-hidden="true"></div>
+      </div>
+      <p class="viewer__drag" data-i18n="viewer.drag">Arrossega per girar</p>
+    </div>
+    <div class="viewer__copy">
+      <span class="viewer__tag" id="viewerTag" data-i18n="prod.1.tag">Cera</span>
+      <h3 class="viewer__name" id="viewerName">STMNT Matte Paste</h3>
+      <p class="viewer__text" id="viewerText" data-i18n="prod.1.text">Cera d'acabat mat, fixació forta i sense brillantor. 100 ml.</p>
+      <a class="btn btn--brass" href="tel:+34931350381" data-i18n="viewer.ask">Pregunta'ns al local</a>
+    </div>
+  </div>
+</div>
 
 <script src="assets/js/site.js"></script>
 </body>
